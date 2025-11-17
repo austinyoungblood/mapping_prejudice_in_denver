@@ -24,8 +24,6 @@ The script will:
 4. Calculate neighborhood-level occupant concentrations (Question 2) and deed counts (Question 4), updating `demo/README.md` tables.
 5. Print textual answers for Questions 1–5 in the terminal, including narrative summaries of the racialized statements and suggested contextual datasets.
 
-If the network request fails (e.g., offline work), you can temporarily download the JSON file manually and modify `fetch_data` to read from disk until connectivity returns.
-
 ## Updating Results
 
 Whenever you rerun `project_script.py`, remember to:
@@ -33,5 +31,3 @@ Whenever you rerun `project_script.py`, remember to:
 1. Check `map.png` and `demo/README.md` for changes (tables are auto-updated).
 2. Review terminal output for any errors or missing-data warnings.
 3. Commit the updated artifacts if you want to capture a snapshot of the latest analysis.
-
-For questions or future enhancements (e.g., caching data, adding tests, exporting CSVs), feel free to open an issue or extend the main script.
